@@ -1,0 +1,131 @@
+[
+  {
+    "title": "Promise in Darkness",
+    "platform": "YouTube",
+    "videoId": "yLoRhRTUZW4",
+    "url": "https://youtu.be/yLoRhRTUZW4",
+    "categories": [
+      "short-films"
+    ],
+    "description": "Short film shared on YouTube.",
+    "layout": "project-card-wide"
+  },
+  {
+    "title": "Promise in Darkness — Trailer",
+    "platform": "YouTube",
+    "videoId": "UITqn7H5wos",
+    "url": "https://youtu.be/UITqn7H5wos",
+    "categories": [
+      "short-films"
+    ],
+    "description": "Trailer for Promise in Darkness.",
+    "layout": "project-card-tall"
+  },
+  {
+    "title": "LEVEL UP",
+    "platform": "YouTube",
+    "videoId": "23x664YGM1k",
+    "url": "https://youtu.be/23x664YGM1k",
+    "categories": [
+      "short-films"
+    ],
+    "description": "A motivational short film about a boy who changes his life alone.",
+    "layout": "project-card-offset"
+  },
+  {
+    "title": "Invisible Views",
+    "platform": "YouTube",
+    "videoId": "FmISZpCKsKs",
+    "url": "https://youtu.be/FmISZpCKsKs",
+    "categories": [
+      "short-films"
+    ],
+    "description": "The untold story of an introvert creator, where online fame meets real-life silence.",
+    "layout": "project-card-wide project-card-low"
+  },
+  {
+    "title": "New Faces, New Vibes",
+    "platform": "Instagram",
+    "shortcode": "DdL56F6zxC9",
+    "url": "https://www.instagram.com/reel/DdL56F6zxC9/",
+    "categories": [
+      "content-creation"
+    ],
+    "description": "New faces. New vibes. New beginnings. Welcome to the college life.",
+    "layout": "project-card-offset project-card-left"
+  },
+  {
+    "title": "Orientation Day Edit",
+    "platform": "Instagram",
+    "shortcode": "DcDVU1lPVeT",
+    "url": "https://www.instagram.com/reel/DcDVU1lPVeT/",
+    "categories": [
+      "editing",
+      "content-creation"
+    ],
+    "description": "An edit of Orientation Day.",
+    "layout": "project-card-wide"
+  },
+  {
+    "title": "Soori — Transition Edit",
+    "platform": "Instagram",
+    "shortcode": "DcndY-VhnHm",
+    "url": "https://www.instagram.com/reel/DcndY-VhnHm/",
+    "categories": [
+      "editing",
+      "content-creation"
+    ],
+    "description": "A Soori transition edit, moving from comedy to mass vibes.",
+    "layout": "project-card-tall project-card-right"
+  },
+  {
+    "title": "From Pitch to Podium",
+    "platform": "Instagram",
+    "shortcode": "DP839XkkzaW",
+    "url": "https://www.instagram.com/reel/DP839XkkzaW/",
+    "categories": [
+      "content-creation"
+    ],
+    "description": "A reel about St. Martin’s NDLI Team and its recognition.",
+    "layout": "project-card-wide project-card-low"
+  },
+  {
+    "title": "Quiet Water",
+    "platform": "Photography",
+    "format": "Landscape photograph",
+    "image": "assets/quiet-water.jpg",
+    "alt": "A calm lake below tree-covered hills",
+    "url": "assets/quiet-water.jpg",
+    "categories": [
+      "photography"
+    ],
+    "description": "A quiet lake framed by forested hills and a wide, open sky.",
+    "layout": "project-card-wide"
+  },
+  {
+    "title": "Last Light",
+    "platform": "Photography",
+    "format": "Landscape photograph",
+    "image": "assets/last-light.jpg",
+    "alt": "Orange sunset behind distant trees and power lines",
+    "url": "assets/last-light.jpg",
+    "categories": [
+      "photography"
+    ],
+    "description": "The last warm light of day settles over a distant tree line.",
+    "layout": "project-card-offset project-card-left"
+  },
+  {
+    "title": "The Crossing",
+    "platform": "Photography",
+    "format": "Landscape photograph",
+    "image": "assets/crossing.jpg",
+    "alt": "A wooden walkway reaching into still water at dusk",
+    "url": "assets/crossing.jpg",
+    "categories": [
+      "photography"
+    ],
+    "description": "A long wooden walkway leads toward the water in the fading light.",
+    "layout": "project-card-tall project-card-right"
+  }
+]

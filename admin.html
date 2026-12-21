@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Portfolio Studio</title><link rel="stylesheet" href="admin.css"><script src="admin.js" defer></script></head>
+<body>
+<main>
+<section id="login" class="login"><p class="kicker">CINETRAIL DIARIES</p><h1>Portfolio Studio</h1><p>Sign in to manage your website.</p><form id="login-form"><label>Password<input id="password" type="password" autocomplete="current-password" required></label><button>Sign in</button></form><p id="login-error" role="alert"></p></section>
+<section id="studio" hidden>
+<header><div><p class="kicker">CINETRAIL DIARIES</p><h1>Portfolio Studio</h1></div><div class="actions"><a href="/" target="_blank">View website ↗</a><button id="publish">Publish changes</button><button class="secondary" id="logout">Sign out</button></div></header>
+<p id="status" role="status"></p>
+<nav id="tabs"><button data-tab="content">Page content</button><button data-tab="projects">Projects</button><button data-tab="appearance">Appearance</button><button data-tab="security">Password</button></nav>
+<section id="content" class="panel"><h2>Page content</h2><p>Edit the text, links and images used throughout the page. Upload files or enter a URL or file path.</p><div id="fields"></div></section>
+<section id="projects" class="panel" hidden><h2>Portfolio projects</h2><p>Add, edit, reorder or remove cards.</p><button id="add">Add project</button><div id="project-list"></div></section>
+<section id="appearance" class="panel" hidden><h2>Appearance</h2><label>Accent color<input type="color" id="accent" value="#704cf4"></label><p>Changes the main purple accent throughout the site.</p></section>
+<section id="security" class="panel" hidden><h2>Change password</h2><form id="password-form"><div class="field"><label>Current password<input id="current-password" type="password" autocomplete="current-password" required></label></div><div class="field"><label>New password<input id="new-password" type="password" minlength="8" autocomplete="new-password" required></label></div><button>Update password</button></form></section>
+</section>
+<iframe id="source" src="/" title="Website content source" hidden></iframe>
+</main></body></html>
